@@ -30,6 +30,8 @@ $ cd /root-of-forked-directory
 $ python -m http.server # Defaults to port 8000, you can change by providing an additional integer for the desired port
 ```
 
+The local website is viewable at http://localhost:8000/, assuming the default port 8000 was used.
+
 ## Option: Hosting your website on GitHub pages
 
 GitHub provides a free hosted page for each [GitHub user](https://pages.github.com/). You can setup your page either via:
